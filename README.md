@@ -13,13 +13,9 @@ Generated 10.000 events of *pp → μ⁺ μ⁻ j* using MadGraph5.
   
   For kinematic analysis, both μ⁺ and μ⁻ are counted separately; therefore, for 10.000 events simulated, 20.000 muons are recorded.
   
-  In contrary, for invariant mass reconstruction, μ⁺ and μ⁻ has to be identified separately.
+  For invariant mass reconstruction, μ⁺ and μ⁻ has to be identified separately.
   
-  (To calculate the invariant mass, the relativistic formula
-  $$
-  m^2 = E^2 - p_x^2 + p_y^2 - p_z^2
-  $$
-  is used.)
+  (To calculate the invariant mass, the relativistic formula $m^2 = E^2 - p_x^2 - p_y^2 - p_z^2$ is used.)
 
 ![Kinematic plots](muon.png)
   The muon pT (transverse momentum) distribution peaks at 40-50 GeV. Since the initial state has no net pT in pp collisions and the momentum is conserved, the sum of pT in the final state must also be zero. This indicates that some other particles (accompanying jets) carry the balancing pT, which is reasonable. The point of peak (40-50 GeV) is less than Z boson's actual mass since the pT observed depends on the decay angle. 
