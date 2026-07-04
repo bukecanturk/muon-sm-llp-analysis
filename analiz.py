@@ -2,6 +2,7 @@ import pylhe
 import math
 import matplotlib.pyplot as plt
 
+#file: generate p p > mu- mu+ j & launch 10.000 events
 file = "/mnt/c/Users/bukec/pp_mumuj/Events/run_01/unweighted_events.lhe"
 
 muon_pT = []
